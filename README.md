@@ -1,6 +1,6 @@
 # Shinwari Press: Printing Business Management System
 
-> **Client project** · Built by [Rahimi Tech Solution](https://github.com/rahimiabdulrahmanab) · The source code is private to the client.
+> **Client project** · Built by [Rahimi Tech Solution](https://github.com/AbdulRahmanRahimi) · The source code is private to the client.
 
 A management system for **New Afghan Shinwari Printing Services** (افغان شینواری مطبعه). It covers inventory, customer orders, customer and supplier accounts, and WhatsApp notices.
 
